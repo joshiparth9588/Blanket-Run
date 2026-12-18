@@ -91,3 +91,5 @@ if st.session_state.donations:
 
 else:
     st.info("No donations received yet.")
+
+#Blanket Run - AWS S3 Project

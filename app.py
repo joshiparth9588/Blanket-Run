@@ -28,10 +28,27 @@ st.set_page_config(
 BUCKET_NAME = "blanket-run-parth-2026-01"
 REGION = "ap-south-1"
 
-s3 = boto3.client(
-    "s3",
-    region_name=REGION
-)
+# Streamlit Cloud credentials are stored in App Secrets.
+# Locally, boto3 uses the normal AWS credential chain.
+
+try:
+    aws_access_key_id = st.secrets["AWS_ACCESS_KEY_ID"]
+    aws_secret_access_key = st.secrets["AWS_SECRET_ACCESS_KEY"]
+    aws_region = st.secrets.get("AWS_DEFAULT_REGION", REGION)
+
+    s3 = boto3.client(
+        "s3",
+        region_name=aws_region,
+        aws_access_key_id=aws_access_key_id,
+        aws_secret_access_key=aws_secret_access_key
+    )
+
+except (KeyError, FileNotFoundError):
+
+    s3 = boto3.client(
+        "s3",
+        region_name=REGION
+    )
 
 
 # =====================================

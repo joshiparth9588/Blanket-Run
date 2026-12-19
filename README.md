@@ -1,76 +1,87 @@
-# 🧣 Blanket Run
-### Spread Warmth, Share Hope ❤️
+# 🧣 Blanket Run – Spread Warmth, Share Hope ❤️
 
-Blanket Run is an AWS-powered winter blanket donation platform that connects people who want to donate blankets with people who need warmth during winter.
+Blanket Run is an AWS-powered web application designed to connect blanket donors with people who need warmth during cold weather.
 
-## 🎯 Problem Statement
-Many people struggle to stay warm during winter due to a lack of blankets. Blanket Run provides a simple digital platform to record and manage blanket donations.
+The platform allows users to donate blankets, track donations, and view donation statistics through an interactive dashboard.
+
+## 🌟 Project Overview
+
+The main goal of Blanket Run is to encourage blanket donations and make donation tracking simple, accessible, and transparent.
 
 ## ✨ Features
-- Submit blanket donations.
-- Store donation records securely in AWS S3.
-- View total donations and blankets.
-- View city-wise donation statistics.
-- Search donations by city.
-- Dashboard with donation insights.
-- Simple and user-friendly interface.
-- Contact numbers are not displayed in public donation records.
+
+- 🏠 Home Page with project introduction.
+- 🎁 Online Blanket Donation Form.
+- 📊 Interactive Dashboard.
+- 🔍 City-wise Donation Search.
+- 📈 Donation Statistics and Analytics.
+- ☁️ AWS S3 Cloud Storage.
+- 🔒 Contact numbers are not displayed in public donation records.
 
 ## 🛠️ Technologies Used
-- Python
-- Streamlit
-- AWS S3
-- Boto3
-- Pandas
-- Git & GitHub
 
-## ☁️ AWS Services
-**Amazon S3:** Used to store donation records in JSON format.
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Streamlit | Web application |
+| AWS S3 | Cloud data storage |
+| Boto3 | AWS integration |
+| Pandas | Data processing |
+| GitHub | Source code management |
+| Streamlit Community Cloud | Application deployment |
 
-**AWS Region:** ap-south-1
+## ☁️ AWS Architecture
 
-## 🚀 How to Run the Project
+**Application Flow:**
 
-1. Clone the repository:
+User → Streamlit Web App → Python + Boto3 → Amazon S3 → Donation Data
 
-   `git clone https://github.com/joshiparth9588/Blanket-Run.git`
+Amazon S3 stores donation records in JSON format.
 
-2. Open the project folder:
+## 🚀 Live Demo
 
-   `cd Blanket-Run`
+[Open Blanket Run Live Application](https://joshiparth9588-blanket-run-app-oygpwt.streamlit.app)
 
-3. Install dependencies:
+## 💻 Run Locally
 
-   `pip install -r requirements.txt`
+### 1. Clone Repository
 
-4. Configure your AWS credentials securely.
-
-5. Run the application:
-
-   `streamlit run app.py`
-
-## 📁 Project Structure
-
-```text
-Blanket-Run/
-│
-├── app.py
-├── app_backup.py
-├── requirements.txt
-├── README.md
-└── .gitignore
+```bash
+git clone https://github.com/joshiparth9588/Blanket-Run.git
 ```
+
+### 2. Open Project Folder
+
+```bash
+cd Blanket-Run
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run Application
+
+```bash
+streamlit run app.py
+```
+
+## 🎯 Project Objectives
+
+- Encourage people to donate blankets.
+- Make donation management easier.
+- Provide transparent donation statistics.
+- Use cloud technology for storing donation records.
+- Support community welfare through technology.
 
 ## 👨‍💻 Developer
 
-Developed by **Parth Joshi**
+**Parth Joshi**
 
 GitHub: [joshiparth9588](https://github.com/joshiparth9588)
 
-## ❤️ Project Goal
+## ❤️ Our Mission
 
-To make winter donation management easier and help spread warmth to people in need.
-
----
-
-**Built with Python, Streamlit and AWS ☁️**
+**Every blanket brings warmth and every donation brings hope.**

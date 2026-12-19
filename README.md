@@ -202,3 +202,10 @@ Watch the Blanket Run project demonstrations:
 
 1. [Demo Video 1](https://youtu.be/04GSymEKgrI)
 2. [Demo Video 2](https://youtu.be/xAKmOiBX64Y)
+
+
+## 📊 Project Presentation
+
+Explore the complete Blanket Run project overview, including its problem statement, solution, key features, technology stack, target users, and future scope.
+
+📥 **[Download Project Presentation (PPT)](./Blanket_Run_Project_Overview.pptx)**

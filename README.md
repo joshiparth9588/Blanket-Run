@@ -1,54 +1,76 @@
-🧣 Blanket Run
+# 🧣 Blanket Run
+### Spread Warmth, Share Hope ❤️
 
-Spread Warmth, Share Hope ❤️
+Blanket Run is an AWS-powered winter blanket donation platform that connects people who want to donate blankets with people who need warmth during winter.
 
-Blanket Run is an AWS-powered winter blanket donation platform that connects donors with people who need warmth during winter.
+## 🎯 Problem Statement
+Many people struggle to stay warm during winter due to a lack of blankets. Blanket Run provides a simple digital platform to record and manage blanket donations.
 
-🎯 Problem Statement
+## ✨ Features
+- Submit blanket donations.
+- Store donation records securely in AWS S3.
+- View total donations and blankets.
+- View city-wise donation statistics.
+- Search donations by city.
+- Dashboard with donation insights.
+- Simple and user-friendly interface.
+- Contact numbers are not displayed in public donation records.
 
-Many people struggle to stay warm during winter due to a lack of blankets. Blanket Run provides a simple platform to record and manage blanket donations.
+## 🛠️ Technologies Used
+- Python
+- Streamlit
+- AWS S3
+- Boto3
+- Pandas
+- Git & GitHub
 
-✨ Features
+## ☁️ AWS Services
+**Amazon S3:** Used to store donation records in JSON format.
 
-* Submit blanket donations.
-* Store donation records in AWS S3.
-* View total donors and total blankets.
-* Search donations by city.
-* View city-wise donation statistics.
-* Refresh donation records.
+**AWS Region:** ap-south-1
 
-🛠️ Technologies Used
+## 🚀 How to Run the Project
 
-* Python
-* Streamlit
-* AWS S3
-* Boto3
-* GitHub
+1. Clone the repository:
 
-☁️ AWS Services
+   `git clone https://github.com/joshiparth9588/Blanket-Run.git`
 
-Amazon S3: Stores donation records as JSON files.
+2. Open the project folder:
 
-🚀 How to Run
+   `cd Blanket-Run`
 
-1. Clone this repository.
-2. Install dependencies:
+3. Install dependencies:
 
-pip install -r requirements.txt
+   `pip install -r requirements.txt`
 
-3. Configure AWS credentials securely using AWS CLI.
-4. Run the application:
+4. Configure your AWS credentials securely.
 
-streamlit run app.py
+5. Run the application:
 
-🔐 Security
+   `streamlit run app.py`
 
-* S3 bucket access is private.
-* AWS credentials should never be uploaded to GitHub.
-* IAM permissions are used for controlled S3 access.
+## 📁 Project Structure
 
-👨‍💻 Project
+```text
+Blanket-Run/
+│
+├── app.py
+├── app_backup.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-Blanket Run – AWS-powered winter blanket donation platform.
+## 👨‍💻 Developer
 
-Built for Winter Hacks 2026.
+Developed by **Parth Joshi**
+
+GitHub: [joshiparth9588](https://github.com/joshiparth9588)
+
+## ❤️ Project Goal
+
+To make winter donation management easier and help spread warmth to people in need.
+
+---
+
+**Built with Python, Streamlit and AWS ☁️**

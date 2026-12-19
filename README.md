@@ -195,3 +195,10 @@ Project Repository: [Blanket Run](https://github.com/joshiparth9588/Blanket-Run)
 Let's use technology to make a difference and help people stay warm during cold weather.
 
 **Spread Warmth. Share Hope. 🧣❤️**
+
+## 🎥 Project Demo Videos
+
+Watch the Blanket Run project demonstrations:
+
+1. [Demo Video 1](https://youtu.be/04GSymEKgrI)
+2. [Demo Video 2](https://youtu.be/xAKmOiBX64Y)
